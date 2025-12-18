@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello! How can I help you today?", "Hi there!"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["Where is my order?", "Track my order"],
+      "responses": ["Please provide your order ID to track your order."]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["I want a refund", "Return my product"],
+      "responses": ["Refunds are processed within 5-7 business days."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Thank you"],
+      "responses": ["Thank you for contacting support!", "Have a great day!"]
+    }
+  ]
+}
